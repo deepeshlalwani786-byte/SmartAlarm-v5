@@ -1,0 +1,3 @@
+-keep class com.smartalarm.app.data.** { *; }
+-keep class com.smartalarm.app.water.** { *; }
+-keep class com.smartalarm.app.timer.** { *; }
